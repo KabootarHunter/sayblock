@@ -1,0 +1,10 @@
+{
+	"schemaVersion": 1,
+	"id": "sayblock-test",
+	"version": "1.0.0",
+	"name": "SayBlock tests",
+	"environment": "*",
+	"entrypoints": {
+		"fabric-client-gametest": ["com.tingting.sayblock.test.SayBlockGameTest"]
+	}
+}

@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "sayblock",
+	"version": "${version}",
+	"name": "SayBlock",
+	"description": "Say a block name out loud and it vanishes around you. Always-listening offline speech (Whisper) picks every block out of normal sentences and clears it in a 51x51 column down to bedrock. Client-side: works on any server where you are OP, including Aternos.",
+	"authors": ["Ash"],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/sayblock/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.tingting.sayblock.SayBlockClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
